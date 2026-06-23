@@ -1,5 +1,7 @@
 # 🍔 Food-101 Classifier: Deep Learning con MLOps
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/jrodriguezz10/ProyectoIA)
+
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange)
 ![MLflow](https://img.shields.io/badge/MLflow-Tracking-blue)
@@ -80,6 +82,10 @@ python3 -m http.server 7860
 ```
 
 Después abre `http://127.0.0.1:7860`, selecciona una imagen y pulsa **Analizar imagen**. La primera ejecución descarga aproximadamente 95 MB del modelo cuantizado; las siguientes reutilizan la caché del navegador.
+
+### Despliegue en Render
+
+Pulsa **Deploy to Render** al inicio de este README, inicia sesión en Render y aprueba el Blueprint. Render publicará `index.html` como sitio estático y lo actualizará desde la rama `main`.
 
 ### Entrenamiento en Colab
 
